@@ -6,17 +6,18 @@
  * 想调整关卡顺序或去掉某些关卡，只需修改下面的 LEVEL_ORDER。
  */
 
-const range10 = (prefix) =>
-  Array.from({ length: 10 }, (_, i) => `${prefix}_level${i + 1}`);
-
-/**
- * Play order — exactly 10 levels (matches the 10-slot level-select background).
- * Currently the easy set as a placeholder; swap in the redesigned levels here.
- * hard_/special_ level files are kept in the registry but are not in the sequence.
- * 游玩顺序——正好 10 关（对应选关背景的 10 个位置）。目前先用 easy 这套占位，
- * 重做好的关卡替换到这里即可。hard_/special_ 文件保留在注册表中，但不在序列里。
- */
-export const LEVEL_ORDER = range10("easy");
+/** Play order for the main campaign / 主线关卡顺序。 */
+export const LEVEL_ORDER = [
+  "easy_level1",
+  "easy_level2",
+  "hard_level1",
+  "easy_level3",
+  "hard_level2",
+  "easy_level5",
+  "hard_level3",
+  "easy_level6",
+  "hard_level4",
+];
 
 const STORAGE_KEY = "uhelpu_level_progress_v1";
 
